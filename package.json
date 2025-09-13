@@ -1,0 +1,19 @@
+{
+  "name": "SmartGroupCleanerBot",
+  "version": "1.0.0",
+  "description": "Advanced Telegram group cleaner bot with full owner controls",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.2",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "LEGEND KILLER ANONYMOUS",
+  "license": "MIT"
+}

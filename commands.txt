@@ -1,0 +1,93 @@
+# =========================
+# Owner Commands (DM only)
+# =========================
+/genpass           - Generate activation password
+/groups            - View active groups data
+/all_cmds          - Show all commands (hidden)
+/help_own          - Owner-only help
+
+# =========================
+# Group Commands
+# =========================
+/setup             - Activate bot in group (authorized)
+/settime <seconds> - Set auto-delete time
+/autodelete_on     - Enable auto delete
+/autodelete_off    - Disable auto delete
+/linkprotection_on - Enable link protection
+/linkprotection_off- Disable link protection
+/fPromote @user    - Fake promote user
+/sMute @user       - Fake mute user
+/fDemote @user     - Fake demote user
+/sUnmute @user     - Fake unmute user
+/count             - Count total messages in chat
+/info              - Get user info
+/ginfo             - Get group info
+/unpinall          - Unpin all messages
+/antichannelpin <on/off> - Disable channel auto-pins
+/pinned            - Show current pinned message
+
+# =========================
+# Admin Commands
+# =========================
+/Promote @user
+/Demote @user
+/Mute @user
+/Unmute @user
+/Ban @user
+/Unban @user
+/Del               - Delete message
+/Pin               - Pin message
+/Unpin             - Unpin message
+/Repin             - Repin message
+/Settings          - Show group settings
+/Reload            - Reload bot
+/fpromote          - Promote with full rights
+/tmute <time>      - Temporarily mute user
+/unmuteall         - Unmute all muted users
+/kick              - Kick user
+/dkick             - Kick by reply
+/skick             - Silent kick
+/smute             - Silent mute
+/kickdead          - Kick inactive users
+/zombies           - Check deleted accounts
+/Break             - Kill bot (sudo only)
+/Addowner          - Add owner by ID/reply/username
+/utag              - Tag all users (group only)
+/atag              - Tag all admins (group only)
+
+# =========================
+# Feedback / Report
+# =========================
+/Report            - Send report to owner GC
+/Feedback          - Send feedback to owner GC
+
+# =========================
+# Activation & Pass
+# =========================
+/Activate          - Activate bot with pass
+# Only works after pass is used
+# Force channels must be joined
+
+# =========================
+# Welcome / Departure
+# =========================
+/Setwelcome        - Set custom welcome message
+/Setgoodbye        - Set goodbye message
+/Cleanwelcome      - Clear welcome message
+/Lockall           - Lock all features
+
+# =========================
+# Hidden / Advanced
+# =========================
+/Stats             - Show bot stats
+/Blockedusers      - List blocked users
+/Anti_link_on      - Enable anti-link
+/Anti_link_off     - Disable anti-link
+/Admins            - List current chat admins
+/Admins_pvt        - Send admins list in DM
+/Members           - List users in current chat
+/Members_pvt       - Send members list in DM
+/Info_pvt          - Send user info in DM
+/Message <id>      - Reply to report or feedback
+/Del_broadcast     - Delete previous broadcast
+/Broadcast <type>  - Broadcast media/photo/audio/video/contact/location/document
